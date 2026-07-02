@@ -9,5 +9,4 @@ function mascararCpf($cpf) {
 echo "Cpf Normal: " . "173.876.890-13" . "<br>";
 echo "Cpf Mascarado: " . mascararCpf($cpf) . "<br>";
 
-
 ?>
