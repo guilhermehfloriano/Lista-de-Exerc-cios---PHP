@@ -2,10 +2,9 @@
 
 function analisarTexto($texto) {
 
-$texto = "Neymar Junior é o maior jogador de todos os tempos";
 $palavras = str_word_count($texto);  
-$caracteres = "abcdefghijklmnopqrstuvwxxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!@#$%¨&*";
-$vogais = "aeiouáéíóúAEIOUÁÉÍÓÚ";
+$caracteres = strlen($texto);
+$vogais = "aeiouáéíóúâêôãõAEIOUÁÉÍÓÚÂÊÔÃÕ";
 $consoantes = "bcdfghijklmnpqrstvwxyzBCDFGHJKLMNPQRSTVWXYZ";
 
 }
@@ -16,6 +15,4 @@ echo "Caracteres: " . strlen("Neymar Junior é o maior jogador de todos os tempo
 echo "Número de vogais: " . substr_count("Neymar Junior é o maior jogador de todos os tempos", "aeiouáéíóúAEIOUÁÉÍÓÚ") . "<br>";
 echo "Número de consoantes: " . substr_count("Neymar Junior é o maior jogador de todos os tempos", "bcdfghijklmnpqrstvwxyzBCDFGHJKLMNPQRSTVWXYZ") . "<br>";
 ?>
-    
-
     
