@@ -1,7 +1,7 @@
 <?php
 
 function calculardesconto($valor) {
-  if ($valor > 1000) {
+    if ($valor > 1000) {
         $desconto = 0.3;
     } elseif ($valor > 500) {
         $desconto = 0.2;
@@ -11,10 +11,13 @@ function calculardesconto($valor) {
         $desconto = 0;
     }
 
-$valorcomdesconto = ($valor - ($valor * $desconto));
+    $valorcomdesconto = ($valor - ($valor * $desconto));
 
     return $valorcomdesconto;
 }
+
+$valor = 300;
+$valorcomdesconto = calculardesconto($valor);
 
 if ($valorcomdesconto < 100) {
     echo "O valor com desconto é: " . $valorcomdesconto . "<br>";
@@ -23,7 +26,7 @@ if ($valorcomdesconto < 100) {
 }
 
 echo "O valor original é: " . $valor . "<br>";
-echo "Desconto de: " . ($valor - $valorcomdesconto) . "<br>";
-echo "Valor final da compra: " . $valorcomdesconto . "<br>";
+echo "Desconto de: R$" . ($valor - $valorcomdesconto) . "<br>";
+echo "Valor final da compra: R$" . $valorcomdesconto . "<br>";
 
 ?>
