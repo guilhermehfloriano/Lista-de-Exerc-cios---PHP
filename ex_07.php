@@ -16,17 +16,14 @@ $valorcomdesconto = ($valor - ($valor * $desconto));
     return $valorcomdesconto;
 }
 
-$valor = 100;
-$valorcomdesconto = calculardesconto($valor);
-
 if ($valorcomdesconto < 100) {
     echo "O valor com desconto é: " . $valorcomdesconto . "<br>";
 } else {
-    echo "O valor com desconto é maior que 100$" . "<br>";
+    echo "O valor com desconto é maior que 100" . "<br>";
 }
 
-echo "O valor original é: 100$" . "<br>";
-echo "Desconto de: " . ($valor * $desconto) . "$<br>";
-echo "Valor final da compra: " . $valorcomdesconto . "$<br>";
+echo "O valor original é: " . $valor . "<br>";
+echo "Desconto de: " . ($valor - $valorcomdesconto) . "<br>";
+echo "Valor final da compra: " . $valorcomdesconto . "<br>";
 
 ?>
